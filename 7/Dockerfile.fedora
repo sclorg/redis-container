@@ -61,7 +61,7 @@ ENV CONTAINER_SCRIPTS_PATH=/usr/share/container-scripts/redis \
     REDIS_PREFIX=/usr \
     REDIS_CONF=/etc/redis/redis.conf
 
-COPY root /
+COPY --exclude=opensslcnf.config root /
 
 # this is needed due to issues with squash
 # when this directory gets rm'd by the container-setup
